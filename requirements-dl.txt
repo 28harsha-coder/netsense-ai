@@ -1,0 +1,5 @@
+# Deep-learning extras (PyTorch autoencoder).
+# CPU-only wheel (small, good for laptops/CI):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# On a CUDA GPU server, install the matching CUDA build from https://pytorch.org
+torch>=2.2

@@ -1,0 +1,9 @@
+services:
+  netsense:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # Set a key to require X-API-Key on /predict and /lab/status
+      - NETSENSE_API_KEY=${NETSENSE_API_KEY:-}
+    restart: unless-stopped
